@@ -143,7 +143,6 @@ h1 { font-size: clamp(4rem, 6vw, 7rem); }
 footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2rem var(--pad); border-top: 1px solid var(--line); font-size: .8rem; }
 footer p { color: var(--muted); }
 
-/* Expandable CV inside the profile section */
 .cv-panel { grid-column: 2 / -1; width: 100%; margin-top: clamp(2rem, 5vw, 5rem); color: var(--paper); background: var(--ink); box-shadow: 0 1.5rem 4rem rgba(23,23,20,.14); }
 .cv-panel summary { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 2rem; min-height: 11rem; padding: clamp(2rem, 4vw, 3.5rem); cursor: pointer; list-style: none; overflow: hidden; transition: background .3s ease; }
 .cv-panel summary::before { content: "CV"; position: absolute; right: clamp(6rem, 12vw, 12rem); top: 50%; transform: translateY(-52%); color: rgba(241,240,234,.045); font: 500 clamp(7rem, 15vw, 14rem)/1 Manrope,sans-serif; letter-spacing: -.09em; pointer-events: none; }
@@ -187,7 +186,6 @@ footer p { color: var(--muted); }
 .cv-download { display: inline-block; padding: .75rem 1rem; border: 1px solid var(--paper); color: var(--paper); text-decoration: none; }
 .cv-download:hover, .cv-download:focus-visible { color: var(--ink); background: var(--paper); }
 
-/* Fullscreen project gallery */
 .image-lightbox {
   width: 100vw;
   max-width: none;
